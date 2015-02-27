@@ -1,4 +1,4 @@
-#summary Frequently Asked Questions
+Frequently Asked Questions
 
 This text may be a little outdated.
 
