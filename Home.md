@@ -2,7 +2,7 @@ SQLite Manager is a lightweight extension for firefox, thunderbird, seamonkey, k
 
 ### Downloads
 
-- SQLite Manager is available as a XULRunner application too. The file with XR in its name is the zip of the XULRunner application. [Read More...](https://code.google.com/p/sqlite-manager/wiki/XulrunnerApplication)
+- SQLite Manager is available as a XULRunner application too. The file with XR in its name is the zip of the XULRunner application. [Read More...](https://github.com/lazierthanthou/sqlite-manager/wiki/Xulrunner-Application)
 - You can also download from [Mozilla Addons site](https://addons.mozilla.org/addon/sqlite-manager).
 
 ### SQLite Manager for other applications
